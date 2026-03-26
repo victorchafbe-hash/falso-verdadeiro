@@ -11,11 +11,12 @@ console.log (1 == true);
 
 //undefined
 
-let minhavar 
-letvarnull=null;
+let minhaVar; 
+let varNu11 = null;
 
 let numero = 3;
 let texto = "alura";
 
-console.log(typeof numero);
-console.log (typeof texto);
+console.log (minhaVar);
+console.log (varNu11);
+    
